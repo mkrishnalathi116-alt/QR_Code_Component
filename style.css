@@ -1,0 +1,81 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+for google fonts */
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Slate300: hsl(212, 45%, 89%);
+    --Slate500: hsl(216, 15%, 48%);
+    --Slate900: hsl(218, 44%, 22%);
+}
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: Outfit , sans-serif;
+    background-color: var(--Slate300);
+}
+/* justify-content; align-iterms; gap; 
+works on only display flex and grid */
+main {
+    /* border: 1px solid green; */
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.qr-code-project {
+    justify-content: center;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 1rem;
+    padding: 1rem;
+    width: 18.75rem;
+    background-color: var(--White);
+}
+.qr-img {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+.qr-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.all-details {
+    padding: 0rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+.all-details h1 {
+    color: var(--Slate900);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+.all-details p {
+    color: var(--Slate500);
+}
+h1,
+p {
+    text-align: center;
+}
+/* in css selector h1 means the css property will be applied to all h1 in that selector
+selector > h1 means the css property will only be applied to the child h1 aur not others like grandchildrens */
+.attribution {
+    margin-bottom: 0.75rem;
+}
