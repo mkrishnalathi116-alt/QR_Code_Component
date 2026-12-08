@@ -21,7 +21,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    font-size: 15px;
+    font-size: 0.9375rem;
     font-weight: 400;
     font-family: Outfit , sans-serif;
     background-color: var(--Slate300);
@@ -69,8 +69,8 @@ main {
 .all-details p {
     color: var(--Slate500);
 }
-p,
-h1 {
+h1,
+p {
     text-align: center;
 }
 /* in css selector h1 means the css property will be applied to all h1 in that selector
