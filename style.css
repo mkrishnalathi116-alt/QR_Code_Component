@@ -21,7 +21,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    font-size: clamp(0.94rem, 0.28vi + 0.87rem, 1.13rem);
+    font-size: 0.9375rem;
     font-weight: 400;
     font-family: Outfit , sans-serif;
     background-color: var(--Slate300);
@@ -64,8 +64,7 @@ main {
 .all-details h1 {
     color: var(--Slate900);
     font-weight: 700;
-    font-size: clamp(1.17rem, 0.49vi + 1.06rem, 1.5rem);
-}
+    font-size: 1.25rem;
 }
 .all-details p {
     color: var(--Slate500);
